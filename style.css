@@ -597,7 +597,7 @@ button {
     }
 }
 
-@media (min-width: 481px) and (max-width: 700px) {
+@media (min-width: 481px) and (max-width: 700px) and (orientation: landscape) {
     .container {
         grid-template-columns: 1fr 1fr;
     }
