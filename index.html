@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff7f8">
+    <title>Unlock Your Surprise my love</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <div class="background-slideshow" aria-hidden="true">
+        <div class="background-slide"><img class="background-photo" src="background-photo-1.png" alt=""></div>
+        <div class="background-slide"><img class="background-photo" src="background-photo-2.png" alt=""></div>
+        <div class="background-slide"><img class="background-photo" src="background-photo-3.png" alt=""></div>
+        <div class="background-slide"><img class="background-photo" src="background-photo-4.png" alt=""></div>
+        <div class="background-slide"><img class="background-photo" src="background-photo-5.png" alt=""></div>
+        <div class="background-glow"></div>
+    </div>
+
+    <header class="header">
+        A Little Surprise <span>For You my love 💕</span>
+    </header>
+
+    <main class="container">
+        <section class="left" aria-label="Gift">
+            <div class="decoration d1" aria-hidden="true">✦</div>
+            <div class="decoration d2" aria-hidden="true">♡</div>
+            <div class="decoration d3" aria-hidden="true">✧</div>
+
+            <div class="gift-card">
+                <div class="bunny-box">
+                    <div class="bunny" aria-hidden="true">🐰</div>
+                    <div class="gift-bow" aria-hidden="true">
+                        <span></span>
+                        <span></span>
+                        <i></i>
+                    </div>
+                </div>
+            </div>
+
+            <div class="guard">✨ Mochi guards your gift ✨</div>
+        </section>
+
+        <section class="right" aria-labelledby="page-title">
+            <div class="lock" aria-hidden="true">🔐</div>
+            <h1 id="page-title">Unlock Your Surprise</h1>
+            <p>Enter the 6-digit secret code 💗</p>
+
+            <div class="code-display" aria-label="Entered code">
+                <div class="code-box" id="box0"></div>
+                <div class="code-box" id="box1"></div>
+                <div class="code-box" id="box2"></div>
+                <div class="code-box" id="box3"></div>
+                <div class="code-box" id="box4"></div>
+                <div class="code-box" id="box5"></div>
+            </div>
+
+            <div class="keypad" aria-label="Number keypad">
+                <button class="key" type="button" onclick="press(1)" aria-label="1">1</button>
+                <button class="key" type="button" onclick="press(2)" aria-label="2">2</button>
+                <button class="key" type="button" onclick="press(3)" aria-label="3">3</button>
+                <button class="key" type="button" onclick="press(4)" aria-label="4">4</button>
+                <button class="key" type="button" onclick="press(5)" aria-label="5">5</button>
+                <button class="key" type="button" onclick="press(6)" aria-label="6">6</button>
+                <button class="key" type="button" onclick="press(7)" aria-label="7">7</button>
+                <button class="key" type="button" onclick="press(8)" aria-label="8">8</button>
+                <button class="key" type="button" onclick="press(9)" aria-label="9">9</button>
+                <button class="key clear" type="button" onclick="clearCode()" aria-label="Delete last digit">⌫</button>
+                <button class="key" type="button" onclick="press(0)" aria-label="0">0</button>
+                <button class="key enter" type="button" onclick="checkCode()" aria-label="Unlock surprise">♥️</button>
+            </div>
+
+            <div class="error" id="error" role="status" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <div class="surprise" id="surprise" role="dialog" aria-modal="true" aria-labelledby="surprise-title" aria-hidden="true">
+        <div class="surprise-content" tabindex="-1">
+            <div class="big-heart" aria-hidden="true">
+                <span>💝 TO</span>
+                <span>MY</span>
+                <span>LOVE 💝</span>
+            </div>
+            <h2 id="surprise-title">Happy Birthday, My Love! ❤️</h2>
+            <p>
+                To the most beautiful girl in my world,
+                <br><br> Happy Birthday, baby! 💗
+                <br><br> I feel so lucky to have you in my life. You make my ordinary days brighter, my heart happier, and my world more beautiful.
+                <br><br> I wish you endless happiness, good health, success, and everything your heart dreams of. No matter what happens, I hope I can always be the person who makes you smile, holds your hand, and loves you a little more every day.
+                <br><br> You deserve all the beautiful things in this world, my sweetheart.
+                <br><br> Thank you for being my happiness. I love you more than words can explain. 🥺❤️
+                <br><br>
+                <strong>
+                    Forever yours, Your favorite person. 💍💕
+                </strong>
+            </p>
+            <button class="close" type="button" onclick="closeSurprise()">Close 💗</button>
+        </div>
+    </div>
+</body>
+
+</html>
