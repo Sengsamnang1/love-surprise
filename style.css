@@ -386,7 +386,7 @@ button {
 .photo-album {
     position: relative;
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     align-items: center;
     gap: 12px;
     margin-bottom: 28px;
@@ -466,6 +466,12 @@ button {
 .photo-album img:nth-of-type(5) {
     --photo-tilt: -3deg;
     animation-delay: 580ms;
+}
+
+.photo-album img:nth-of-type(6) {
+    --photo-tilt: 2deg;
+    animation-delay: 700ms;
+    object-position: center 25%;
 }
 
 .photo-album img:hover {
